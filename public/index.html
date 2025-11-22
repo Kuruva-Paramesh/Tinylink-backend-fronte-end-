@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TinyLink Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>TinyLink Dashboard</h1>
+
+    <!-- Add Link Form -->
+    <form id="link-form">
+      <input type="text" id="url" placeholder="Enter URL" required>
+      <input type="text" id="code" placeholder="Custom code (6-8 chars)">
+      <button type="submit">Add Link</button>
+    </form>
+
+    <!-- Links Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>Code</th>
+          <th>URL</th>
+          <th>Clicks</th>
+          <th>Last Clicked</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="links-table-body"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
